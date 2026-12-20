@@ -4,7 +4,7 @@ FastAPI service that serves a Random Forest classifier trained on the
 [Heart Disease dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset).
 Dockerized and deployable to Render.
 
-**Live URL:** `https://<your-service>.onrender.com` (fill in after deploying)
+**Live URL:** https://heart-disease-api-4zvj.onrender.com (fill in after deploying)
 
 ## Project layout
 
